@@ -65,3 +65,22 @@ FR1 - FR5 **HIGH** due to essential functionaliy
 # Non-Functional Requirements
 
 Potential easier UI accessibility 
+
+***
+
+# Constraints
+
+The UI will be console-based.
+
+You have to use dotnet latest version (10 currently)
+
+
+***
+
+# Prototype
+
+
+<img width="1081" height="832" alt="image" src="https://github.com/user-attachments/assets/c42f1eb6-7387-437f-97da-799e61e14f94" />
+
+
+
