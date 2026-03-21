@@ -41,15 +41,15 @@ At the end of the day, Kevinreflects onhow disorganized his home feels. “If I 
 To create a software that helps to keep track of things bought and their information such as warranty.
 
 * UC1 : Show the all items in table list
-   - FR1 : A function the show all items in table list.
+   - [FR1](https://github.com/Gorloot-dev/CS690-Project/issues/2) : A function the show all items in table list.
 
 * UC2 : Update Items information
-   - FR2 : Add new items in the tracking system
-   - FR3 : Remove the existing items
-   - FR4 : Update the entries in the tracking system
+   - [FR2](https://github.com/Gorloot-dev/CS690-Project/issues/3) : Add new items in the tracking system
+   - [FR3](https://github.com/Gorloot-dev/CS690-Project/issues/4) : Remove the existing items
+   - [FR4](https://github.com/Gorloot-dev/CS690-Project/issues/5): Update the entries in the tracking system
 
 * UC3 : System can identify the duplicated items 
-   - FR5 : The system should be able to provide the duplicated items
+   - [FR5](https://github.com/Gorloot-dev/CS690-Project/issues/6): The system should be able to provide the duplicated items
 
 
 
