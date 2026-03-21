@@ -34,6 +34,15 @@ At the end of the day, Kevinreflects onhow disorganized his home feels. “If I 
 
 
 
-Use Case -
+Use Case and Function Requirement
+•	UC1 : Show the all items in table list
+	   FR1 : A function the show all items in table list.
 
-To keep When the item is bought and the warranty time.
+•	UC2 : Update Items information
+	   FR2 : Add new items in the tracking system
+	   FR3 : Remove the existing items
+	   FR4 : Update the entries in the tracking system
+•	UC3 : System can identify the duplicated items 
+	   FR5 : The system should be able to provide the duplicated items
+
+
