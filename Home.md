@@ -1,12 +1,11 @@
-Welcome to the CS690-Project wiki!
+# Welcome to the CS690-Project wiki!
 
 
-Business Requirement
 
-To create a software that helps to keep track of things bought and their information such as warranty.
+# Scenario: A Day in the Life of Kevin
 
 
-Scenario: A Day in the Life of Kevin
+***
 
 Morning
 
@@ -34,15 +33,35 @@ At the end of the day, Kevinreflects onhow disorganized his home feels. “If I 
 
 
 
-Use Case and Function Requirement
-•	UC1 : Show the all items in table list
-	   FR1 : A function the show all items in table list.
-
-•	UC2 : Update Items information
-	   FR2 : Add new items in the tracking system
-	   FR3 : Remove the existing items
-	   FR4 : Update the entries in the tracking system
-•	UC3 : System can identify the duplicated items 
-	   FR5 : The system should be able to provide the duplicated items
+***
 
 
+# Business Requirement
+
+To create a software that helps to keep track of things bought and their information such as warranty.
+
+* UC1 : Show the all items in table list
+   - FR1 : A function the show all items in table list.
+
+* UC2 : Update Items information
+   - FR2 : Add new items in the tracking system
+   - FR3 : Remove the existing items
+   - FR4 : Update the entries in the tracking system
+
+* UC3 : System can identify the duplicated items 
+   - FR5 : The system should be able to provide the duplicated items
+
+
+
+***
+
+# Prioritization
+
+FR1 - FR5 **HIGH** due to essential functionaliy
+
+
+***
+
+# Non-Functional Requirements
+
+Potential easier UI accessibility 
