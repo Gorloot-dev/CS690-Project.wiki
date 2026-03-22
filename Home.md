@@ -95,35 +95,43 @@ You have to use dotnet latest version (10 currently)
 # Domain Model
 
 
-
-<img width="922" height="471" alt="image" src="https://github.com/user-attachments/assets/36752e42-661b-4e04-8cd9-48b18181e07a" />
-
+<img width="985" height="513" alt="image" src="https://github.com/user-attachments/assets/7f965f9e-2127-48e1-bc26-cf7a53f46f18" />
 
 # Activity Diagrams
 
 
 
-## UC1 FR ### shows all the item in table form
+## UC1 FR 
+
+### shows all the item in table form
 
 <img width="907" height="510" alt="image" src="https://github.com/user-attachments/assets/e28b5d54-252a-452a-b0f3-35003af767aa" />
 
 
-## UC2 FR2 ###  The feature to add the items information
+## UC2 FR2 
+
+###  The feature to add the items information
 
 
 <img width="682" height="582" alt="image" src="https://github.com/user-attachments/assets/56b98525-a1f8-4f5c-be5f-5c9bf26c4072" />
 
 
-## UC2 FR3 ### The feature to delete the item
+## UC2 FR3 
+
+### The feature to delete the item
 
 <img width="562" height="678" alt="image" src="https://github.com/user-attachments/assets/202a2d6d-7d6d-428a-9b99-8e2ab4c4f307" />
 
 
-## UC2 FR4 ### This will edit/update the existing item
+## UC2 FR4 
+
+### This will edit/update the existing item
 
 <img width="597" height="671" alt="image" src="https://github.com/user-attachments/assets/70f8256f-baaf-47e9-b307-2c279b68c21d" />
 
-## UC3 FR5 ### The feature will show all duplicated items or have the option to show the specific one.
+## UC3 FR5 
+
+### The feature will show all duplicated items or have the option to show the specific one.
 
 <img width="832" height="612" alt="image" src="https://github.com/user-attachments/assets/995676f8-0519-4c91-ae2a-b11d2c8e87be" />
 
