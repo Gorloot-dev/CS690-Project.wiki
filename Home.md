@@ -103,14 +103,14 @@ You have to use dotnet latest version (10 currently)
 
 ## UC1 FR 
 
-### shows all the item in table form
+shows all the item in table form
 
 <img width="907" height="510" alt="image" src="https://github.com/user-attachments/assets/e28b5d54-252a-452a-b0f3-35003af767aa" />
 
 
 ## UC2 FR2 
 
-###  The feature to add the items information
+The feature to add the items information
 
 
 <img width="682" height="582" alt="image" src="https://github.com/user-attachments/assets/56b98525-a1f8-4f5c-be5f-5c9bf26c4072" />
@@ -118,20 +118,20 @@ You have to use dotnet latest version (10 currently)
 
 ## UC2 FR3 
 
-### The feature to delete the item
+The feature to delete the item
 
 <img width="562" height="678" alt="image" src="https://github.com/user-attachments/assets/202a2d6d-7d6d-428a-9b99-8e2ab4c4f307" />
 
 
 ## UC2 FR4 
 
-### This will edit/update the existing item
+This will edit/update the existing item
 
 <img width="597" height="671" alt="image" src="https://github.com/user-attachments/assets/70f8256f-baaf-47e9-b307-2c279b68c21d" />
 
 ## UC3 FR5 
 
-### The feature will show all duplicated items or have the option to show the specific one.
+The feature will show all duplicated items or have the option to show the specific one.
 
 <img width="832" height="612" alt="image" src="https://github.com/user-attachments/assets/995676f8-0519-4c91-ae2a-b11d2c8e87be" />
 
@@ -140,7 +140,7 @@ You have to use dotnet latest version (10 currently)
 
 # Architecture
 
-## The program will follow Architecture of Dotnet 10, which is MVC.
+The program will follow Architecture of Dotnet 10, which is MVC.
 
 
 <img width="876" height="613" alt="image" src="https://github.com/user-attachments/assets/925b1d1e-8e07-4a85-8d91-11fa05f3cbe7" />
