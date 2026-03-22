@@ -1,5 +1,7 @@
-# Welcome to the CS690-Project wiki!
+Welcome to the CS690-Project wiki!
 
+
+***
 
 
 # Scenario: A Day in the Life of Kevin
@@ -43,7 +45,7 @@ To create a software that helps to keep track of things bought and their informa
 * UC1 : Show the all items in table list
    - [FR1](https://github.com/Gorloot-dev/CS690-Project/issues/2) : A function the show all items in table list.
 
-* UC2 : Update Items information
+* UC2 : CRUD on Items information
    - [FR2](https://github.com/Gorloot-dev/CS690-Project/issues/3) : Add new items in the tracking system
    - [FR3](https://github.com/Gorloot-dev/CS690-Project/issues/4) : Remove the existing items
    - [FR4](https://github.com/Gorloot-dev/CS690-Project/issues/5): Update the entries in the tracking system
@@ -57,7 +59,11 @@ To create a software that helps to keep track of things bought and their informa
 
 # Prioritization
 
-FR1 - FR5 **HIGH** due to essential functionaliy
+FR1 FR2 FR5 **HIGH** due to essential functionality
+
+FR4 **MEDIUM** Sometimes an update to correct information
+
+FR5 **Low** Deletion usually does not happen since an item is only added after its bought.
 
 
 ***
@@ -82,5 +88,61 @@ You have to use dotnet latest version (10 currently)
 
 <img width="1081" height="832" alt="image" src="https://github.com/user-attachments/assets/c42f1eb6-7387-437f-97da-799e61e14f94" />
 
+
+
+***
+
+# Domain Model
+
+
+
+<img width="922" height="471" alt="image" src="https://github.com/user-attachments/assets/36752e42-661b-4e04-8cd9-48b18181e07a" />
+
+
+# Activity Diagrams
+
+
+
+## UC1 FR ### shows all the item in table form
+
+<img width="907" height="510" alt="image" src="https://github.com/user-attachments/assets/e28b5d54-252a-452a-b0f3-35003af767aa" />
+
+
+## UC2 FR2 ###  The feature to add the items information
+
+
+<img width="682" height="582" alt="image" src="https://github.com/user-attachments/assets/56b98525-a1f8-4f5c-be5f-5c9bf26c4072" />
+
+
+## UC2 FR3 ### The feature to delete the item
+
+<img width="562" height="678" alt="image" src="https://github.com/user-attachments/assets/202a2d6d-7d6d-428a-9b99-8e2ab4c4f307" />
+
+
+## UC2 FR4 ### This will edit/update the existing item
+
+<img width="597" height="671" alt="image" src="https://github.com/user-attachments/assets/70f8256f-baaf-47e9-b307-2c279b68c21d" />
+
+## UC3 FR5 ### The feature will show all duplicated items or have the option to show the specific one.
+
+<img width="832" height="612" alt="image" src="https://github.com/user-attachments/assets/995676f8-0519-4c91-ae2a-b11d2c8e87be" />
+
+
+***
+
+# Architecture
+
+## The program will follow Architecture of Dotnet 10, which is MVC.
+
+
+<img width="850" height="458" alt="image" src="https://github.com/user-attachments/assets/15a17880-5a7c-4fa5-a30f-8db9be2dee9f" />
+
+
+
+***
+
+# User Interface
+
+<img width="714" height="577" alt="image" src="https://github.com/user-attachments/assets/59b5d6a9-01b7-4efa-bc1a-d21d826f1b85" />
 
 
