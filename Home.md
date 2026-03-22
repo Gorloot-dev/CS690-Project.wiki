@@ -143,7 +143,7 @@ You have to use dotnet latest version (10 currently)
 ## The program will follow Architecture of Dotnet 10, which is MVC.
 
 
-<img width="850" height="458" alt="image" src="https://github.com/user-attachments/assets/15a17880-5a7c-4fa5-a30f-8db9be2dee9f" />
+<img width="876" height="613" alt="image" src="https://github.com/user-attachments/assets/925b1d1e-8e07-4a85-8d91-11fa05f3cbe7" />
 
 
 
@@ -151,6 +151,6 @@ You have to use dotnet latest version (10 currently)
 
 # User Interface
 
-<img width="714" height="577" alt="image" src="https://github.com/user-attachments/assets/59b5d6a9-01b7-4efa-bc1a-d21d826f1b85" />
+<img width="732" height="781" alt="image" src="https://github.com/user-attachments/assets/fb57d735-cbd9-4925-b8d0-871527c31871" />
 
 
