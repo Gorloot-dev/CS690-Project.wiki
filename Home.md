@@ -43,34 +43,44 @@ At the end of the day, Kevinreflects onhow disorganized his home feels. “If I 
 To create a software that helps to keep track of things bought and their information such as warranty.
 
 * UC1 : Show the all items in table list
-   - [FR1](https://github.com/Gorloot-dev/CS690-Project/issues/2) : A function the show all items in table list.
+   - [FR2](https://github.com/Gorloot-dev/CS690-Project/issues/3) : A function the show all items in table list.
+   - [FR3](https://github.com/Gorloot-dev/CS690-Project/issues/4) : Ability to navigate back to main menu
 
 * UC2 : CRUD on Items information
-   - [FR2](https://github.com/Gorloot-dev/CS690-Project/issues/3) : Add new items in the tracking system
-   - [FR3](https://github.com/Gorloot-dev/CS690-Project/issues/4) : Remove the existing items
-   - [FR4](https://github.com/Gorloot-dev/CS690-Project/issues/5): Update the entries in the tracking system
+   - [FR4](https://github.com/Gorloot-dev/CS690-Project/issues/5) : The system shall have ability to input new item's name, type and purchase location
+   - [FR5](https://github.com/Gorloot-dev/CS690-Project/issues/6) : The system shall have ability to input date of purchase and Warranty length
+   - [FR6](https://github.com/Gorloot-dev/CS690-Project/issues/7): The system shall allow the user to mark an item as "Important" (boolean)
+   - [FR7](https://github.com/Gorloot-dev/CS690-Project/issues/8): The system shall allow the user to delete an existing item from the inventory
+   - [FR8](https://github.com/Gorloot-dev/CS690-Project/issues/9): The system shall allow the user to edit/update the details of an existing item
 
 * UC3 : System can identify the duplicated items 
-   - [FR5](https://github.com/Gorloot-dev/CS690-Project/issues/6): The system should be able to provide the duplicated items
+   - [FR9](https://github.com/Gorloot-dev/CS690-Project/issues/10): The system shall provide a specific view or report listing items identified as duplicates
+   - [FR10](https://github.com/Gorloot-dev/CS690-Project/issues/15): The system automatically checks for existing items with the exact same name when a new item is being added
 
+* UC4 :  Search and Filter
+   - [FR10](https://github.com/Gorloot-dev/CS690-Project/issues/11): The system shall allow the user to search for an item by name or ID.
+   - [FR11](https://github.com/Gorloot-dev/CS690-Project/issues/12): The system shall allow the user to search for an item by name or ID.
 
-
+* UC5 : Navigating and Data Saving
+   - [FR12](https://github.com/Gorloot-dev/CS690-Project/issues/13): The system shall save the inventory data to a local file (text or CSV/JSON)
+   - [FR13](https://github.com/Gorloot-dev/CS690-Project/issues/14): The system shall load the saved inventory data from the local file upon startup.
+   - [FR1](https://github.com/Gorloot-dev/CS690-Project/issues/2): Menu to show options
 ***
 
 # Prioritization
 
-FR1 FR2 FR5 **HIGH** due to essential functionality
+**HIGH** due to essential functionality - FR1 , FR2, FR3. FR4, FR5, FR12, FR13
 
-FR4 **MEDIUM** Sometimes an update to correct information
+**MEDIUM** Although its in the scenario, it is not high priority - FR8, FR9, FR10
 
-FR5 **Low** Deletion usually does not happen since an item is only added after its bought.
+**Low** Deletion usually does not happen since an item is only added after its bought. FR7, FR11
 
 
 ***
 
 # Non-Functional Requirements
 
-Potential easier UI accessibility 
+Potential easier UI accessibility and FR6 - the entry can be edited, the case of being deleted is very rare.
 
 ***
 
