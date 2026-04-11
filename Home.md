@@ -42,7 +42,8 @@ At the end of the day, Kevinreflects onhow disorganized his home feels. “If I 
 
 To create a software that helps to keep track of things bought and their information such as warranty.
 
-* UC1 : Show the all items in table list
+* UC1 : Show the all items in table list and navigating
+   - [FR1](https://github.com/Gorloot-dev/CS690-Project/issues/2): Menu to show options
    - [FR2](https://github.com/Gorloot-dev/CS690-Project/issues/3) : A function the show all items in table list.
    - [FR3](https://github.com/Gorloot-dev/CS690-Project/issues/4) : Ability to navigate back to main menu
 
@@ -61,19 +62,19 @@ To create a software that helps to keep track of things bought and their informa
    - [FR10](https://github.com/Gorloot-dev/CS690-Project/issues/11): The system shall allow the user to search for an item by name or ID.
    - [FR11](https://github.com/Gorloot-dev/CS690-Project/issues/12): The system shall allow the user to search for an item by name or ID.
 
-* UC5 : Navigating and Data Saving
-   - [FR12](https://github.com/Gorloot-dev/CS690-Project/issues/13): The system shall save the inventory data to a local file (text or CSV/JSON)
-   - [FR13](https://github.com/Gorloot-dev/CS690-Project/issues/14): The system shall load the saved inventory data from the local file upon startup.
-   - [FR1](https://github.com/Gorloot-dev/CS690-Project/issues/2): Menu to show options
+* UC5 : Manage Categories
+   - [FR12](https://github.com/Gorloot-dev/CS690-Project/issues/13): The system shall allow the user to define custom categories for organizing items.
+   - [FR13](https://github.com/Gorloot-dev/CS690-Project/issues/14): The system shall allow the user to assign items to specific categories during creation or editing.
+
 ***
 
 # Prioritization
 
-**HIGH** due to essential functionality - FR1 , FR2, FR3. FR4, FR5, FR12, FR13
+**HIGH** due to essential functionality - FR1 , FR2, FR3. FR4, FR5, 
 
 **MEDIUM** Although its in the scenario, it is not high priority - FR8, FR9, FR10
 
-**Low** Deletion usually does not happen since an item is only added after its bought. FR7, FR11
+**Low** Deletion usually does not happen since an item is only added after its bought. FR7, FR11, FR12, FR13
 
 
 ***
@@ -105,45 +106,48 @@ You have to use dotnet latest version (10 currently)
 # Domain Model
 
 
-<img width="985" height="513" alt="image" src="https://github.com/user-attachments/assets/7f965f9e-2127-48e1-bc26-cf7a53f46f18" />
+![Domain Model](https://github.com/user-attachments/assets/d99dbbd5-2299-4ba0-967e-0da9c3f404db)
 
 # Activity Diagrams
 
 
 
-## UC1 FR 
-
-shows all the item in table form
-
-<img width="907" height="510" alt="image" src="https://github.com/user-attachments/assets/e28b5d54-252a-452a-b0f3-35003af767aa" />
+## UC1 
 
 
-## UC2 FR2 
 
-The feature to add the items information
-
-
-<img width="682" height="582" alt="image" src="https://github.com/user-attachments/assets/56b98525-a1f8-4f5c-be5f-5c9bf26c4072" />
+![UC 1](https://github.com/user-attachments/assets/a5394f11-e77d-444d-828a-a9ede4246290)
 
 
-## UC2 FR3 
 
-The feature to delete the item
-
-<img width="562" height="678" alt="image" src="https://github.com/user-attachments/assets/202a2d6d-7d6d-428a-9b99-8e2ab4c4f307" />
+## UC2  
 
 
-## UC2 FR4 
 
-This will edit/update the existing item
+![U2](https://github.com/user-attachments/assets/1f51281b-ad9a-46db-9c76-b7dc08a73df9)
 
-<img width="597" height="671" alt="image" src="https://github.com/user-attachments/assets/70f8256f-baaf-47e9-b307-2c279b68c21d" />
+![UC 2](https://github.com/user-attachments/assets/cbc3f997-b1a2-4f67-baa2-75a19e681501)
 
-## UC3 FR5 
 
-The feature will show all duplicated items or have the option to show the specific one.
 
-<img width="832" height="612" alt="image" src="https://github.com/user-attachments/assets/995676f8-0519-4c91-ae2a-b11d2c8e87be" />
+## UC3
+
+
+
+![UC 3 ](https://github.com/user-attachments/assets/1d55cb95-9175-4f76-8190-be9fa78d00de)
+
+
+
+## UC4
+
+
+
+![UC4](https://github.com/user-attachments/assets/3ffa1f51-3e9c-441a-aa9c-16753a18d2cc)
+
+## UC5
+
+
+![UC 5](https://github.com/user-attachments/assets/b082084e-cba9-4e69-a6b3-cc46ed70be11)
 
 
 ***
