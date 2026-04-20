@@ -237,7 +237,9 @@ Inventory Manager is a console based and dotnet program.
 
 ## Execution
 
-* CD to the directory using terminal and run CS690-PROJECT.dll
+* CD to the directory  using terminal  
+  - /CS690-Project-main\CS690-PROJECT dotnet run
+  - Go to Directory \CS690-Project-main\CS690-PROJECT\bin\Release\net10.0 dotnet run CS690-PROJECT.dll
 
 
 ***
