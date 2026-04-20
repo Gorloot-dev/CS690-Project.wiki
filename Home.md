@@ -167,4 +167,84 @@ The program will follow Architecture of Dotnet 10, which is MVC.
 
 <img width="743" height="789" alt="image" src="https://github.com/user-attachments/assets/a99ff68e-8501-4cb2-b3b5-9ee69c4b25d9" />
 
+***
+# User document
+
+This application helps you to manage items bought and its detail. An inventory tracker for busy people.
+
+* Show All
+   - This option will show everything that is saved in the system
+ 
+* Add items
+   - All fields are required to be entered.
+   - The fields are Name, Type, Purchase location, Home location, Purchase Date, Warranty End, and Importance
+   - The date can be input only year and month
+
+* Edit Items
+   - The option will show the tables and ask you which ID entry you want to edit.
+   - Everything is editable except for the ID
+
+* Show Duplicate
+
+   - The option will show you the duplicates in the inventory based on the name
+   - The program will also provide count of duplicate items. If there are four items and two of them share the same name, the count will be two.
+
+* Exit
+   - This will simply exit the program.
+
+
+***
+# Development document 
+
+Inventory Manager is a console based and dotnet program.
+
+* Install .NET SDK from [.Net](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+  - Spectre.Console is required to run.
+
+* Install Git from Official Git website
+
+* Clone or Download the program - 
+  - use command : dotnet clone https://github.com/Gorloot-dev/CS690-Project
+* Run the program
+  - use command: dotnet run
+* Test the Program
+  - use the command to test : dotnet test
+
+* Usage Guide
+  - Add Item: Select option 2. Enter details like Name, Type, and Location.
+  - Edit Item: Select option 3. Enter the ID of the item you wish to modify.
+  - Show All: Select option 1 to view a table of all current items.
+
+* Contributing
+ You are welcome to contribute. Please follow below.
+
+  - Fork the repository.
+  - Create a feature branch.
+  - Commit your changes.
+  - Push to the branch and open a Pull Request.
+
+***
+# Deployment
+
+
+***
+## Prerequisites
+
+* [.Net 10 ](https://versionsof.net/core/10.0/10.0.1/) SDK should be installed
+* Go to the latest release - https://github.com/Gorloot-dev/CS690-Project/releases
+* Download and unzip CS690-Project-main-1.0.0.zip
+* Spectre.Console is required - dotnet add package Spectre.Console
+
+## Execution
+
+* CD to the directory using terminal and run CS690-PROJECT.dll
+
+
+***
+
+
+
+
+
+
 
