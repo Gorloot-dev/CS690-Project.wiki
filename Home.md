@@ -60,7 +60,7 @@ To create a software that helps to keep track of things bought and their informa
 
 * UC4 :  Search and Filter
    - [FR10](https://github.com/Gorloot-dev/CS690-Project/issues/11): The system shall allow the user to search for an item by name or ID.
-   - [FR11](https://github.com/Gorloot-dev/CS690-Project/issues/12): The system shall allow the user to search for an item by name or ID.
+   - [FR11](https://github.com/Gorloot-dev/CS690-Project/issues/12): The system shall allow the user to filter the inventory list by category (e.g., Electronics, Tools)
 
 * UC5 : Manage Categories
    - [FR12](https://github.com/Gorloot-dev/CS690-Project/issues/13): The system shall allow the user to define custom categories for organizing items.
