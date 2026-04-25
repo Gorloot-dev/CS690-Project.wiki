@@ -13,7 +13,7 @@
 
 * CD to the directory  using terminal  
   - /CS690-Project-main\CS690-PROJECT - **dotnet run**
-  - Go to Directory \CS690-Project-main\CS690-PROJECT\bin\Release\net10.0 - **dotnet run CS690-PROJECT.dll**
+  - Go to Directory \CS690-Project-main\CS690-PROJECT\bin\Release\net10.0 - **dotnet CS690-PROJECT.dll**
 
 
 ***
