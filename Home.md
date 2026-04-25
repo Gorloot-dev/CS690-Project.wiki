@@ -183,6 +183,7 @@ This application helps you to manage items bought and its detail. An inventory t
 * Edit Items
    - The option will show the tables and ask you which ID entry you want to edit.
    - Everything is editable except for the ID
+   - There is sub-menu that allows user to delete an entry by ID
 
 * Show Duplicate
 
